@@ -1,0 +1,14 @@
+name: umair
+
+on:
+ push:
+   branches:
+     - main
+
+jobs:
+  build: 
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: work
+        run: echo "hello"
